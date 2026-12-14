@@ -5,6 +5,12 @@
   Estudante de Engenharia de Software
 </p>
 
+<p align="center">
+  <a href="https://www.linkedin.com/in/henriquecirilo/">LinkedIn</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/defhnr/Auto-Viabilidade">Projeto em destaque</a>
+</p>
+
 Atuo em suporte técnico, com atividades de monitoramento, diagnóstico de conectividade e redes FTTH. Neste espaço, reúno projetos que partem de problemas da operação e exploram como o código pode apoiar o atendimento e a análise de rede.
 
 ## Minha atuação

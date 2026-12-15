@@ -26,9 +26,9 @@ Atuo em suporte técnico, com atividades de monitoramento, diagnóstico de conec
 
 ### [Auto-Viabilidade — FTTH Lab](https://github.com/defhnr/Auto-Viabilidade)
 
-Uma CTO pode estar perto em linha reta e exigir um caminho muito maior pelas ruas. O projeto explora essa diferença para comparar percursos, verificar portas livres e gerar uma ficha de viabilidade.
+[![Capa do Auto-Viabilidade: mapa e percurso de fibra](https://raw.githubusercontent.com/defhnr/Auto-Viabilidade/main/docs/cover.svg)](https://github.com/defhnr/Auto-Viabilidade)
 
-[![Cenário de estudo com distâncias em linha reta e pelas ruas](https://raw.githubusercontent.com/defhnr/Auto-Viabilidade/main/docs/scenario.svg)](https://github.com/defhnr/Auto-Viabilidade)
+Uma CTO pode estar perto em linha reta e exigir um caminho muito maior pelas ruas. O projeto explora essa diferença para comparar percursos, verificar portas livres e gerar uma ficha de viabilidade.
 
 **O que o projeto demonstra:**
 
@@ -44,6 +44,8 @@ A edição pública usa dados fictícios e funciona sem credenciais ou acesso a 
 
 ### [UPChat Analytics — Laboratório de atendimentos](https://github.com/defhnr/UPChat-Analytics)
 
+[![Capa do UPChat Analytics: conversas e gráficos](https://raw.githubusercontent.com/defhnr/UPChat-Analytics/main/docs/cover.svg)](https://github.com/defhnr/UPChat-Analytics)
+
 Transformar conversas em indicadores exige separar bots, atendimentos humanos e negociações sem confirmação. Este laboratório apresenta motivos de contato, canais e resultados comerciais com regras que podem ser conferidas.
 
 **O que o projeto demonstra:**
@@ -58,6 +60,8 @@ A demonstração usa dados inteiramente fictícios. O código público não se c
 **[Abrir o painel](https://defhnr.github.io/UPChat-Analytics/)** · **[Código e estudo de caso](https://github.com/defhnr/UPChat-Analytics)**
 
 ### [Huawei MA5800-X7 — Virtual Lab](https://github.com/defhnr/huawei-x7-lab)
+
+[![Capa do Huawei X7 Lab: OLT e terminal de estudo](https://raw.githubusercontent.com/defhnr/huawei-x7-lab/main/docs/cover.svg)](https://github.com/defhnr/huawei-x7-lab)
 
 Laboratório local em Python para praticar configuração GPON/FTTH pela CLI simulada da MA5800-X7, começando com um cenário sem clientes provisionados.
 

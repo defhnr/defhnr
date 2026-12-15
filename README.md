@@ -8,7 +8,7 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/henriquecirilo/">LinkedIn</a>
   &nbsp;·&nbsp;
-  <a href="https://github.com/defhnr/Auto-Viabilidade">Projeto em destaque</a>
+  <a href="#projetos-em-destaque">Projetos em destaque</a>
 </p>
 
 Atuo em suporte técnico, com atividades de monitoramento, diagnóstico de conectividade e redes FTTH. Neste espaço, reúno projetos que partem de problemas da operação e exploram como o código pode apoiar o atendimento e a análise de rede.
@@ -22,7 +22,7 @@ Atuo em suporte técnico, com atividades de monitoramento, diagnóstico de conec
 | **Automação** | Projetos com Python, JavaScript, APIs HTTP e integração por MCP. |
 | **Desenvolvimento** | Organização de requisitos, Git/GitHub, testes e documentação, com apoio de ferramentas de IA. |
 
-## Projeto em destaque
+## Projetos em destaque
 
 ### [Auto-Viabilidade — FTTH Lab](https://github.com/defhnr/Auto-Viabilidade)
 
@@ -42,6 +42,21 @@ A edição pública usa dados fictícios e funciona sem credenciais ou acesso a 
 
 **[Explorar o projeto](https://github.com/defhnr/Auto-Viabilidade)** · **[Ler o estudo de caso](https://github.com/defhnr/Auto-Viabilidade/blob/main/docs/CASE_STUDY.md)**
 
+### [UPChat Analytics — Laboratório de atendimentos](https://github.com/defhnr/UPChat-Analytics)
+
+Transformar conversas em indicadores exige separar bots, atendimentos humanos e negociações sem confirmação. Este laboratório apresenta motivos de contato, canais e resultados comerciais com regras que podem ser conferidas.
+
+**O que o projeto demonstra:**
+
+- Validação de registros, deduplicação e separação de versões conflitantes.
+- Classificação da primeira demanda explícita do cliente, com sinalização para revisão.
+- Filtros combinados por mês, canal e cidade, com gráficos e exportação CSV.
+- Processamento de JSON no navegador, testes automatizados e integração contínua.
+
+A demonstração usa dados inteiramente fictícios. O código público não se conecta à API operacional do UPChat.
+
+**[Abrir o painel](https://defhnr.github.io/UPChat-Analytics/)** · **[Código e estudo de caso](https://github.com/defhnr/UPChat-Analytics)**
+
 ## Formação e estudos
 
 - Graduação em **Engenharia de Software** em andamento.
@@ -53,6 +68,6 @@ A edição pública usa dados fictícios e funciona sem credenciais ou acesso a 
 
 I'm Carlos Henrique, a technical support professional and Software Engineering student. My work includes network monitoring, connectivity troubleshooting and FTTH operations.
 
-This portfolio features projects connecting support workflows, networking and automation with Python, JavaScript and APIs. The featured FTTH lab uses synthetic data to demonstrate street routing, free-port checks and automated testing.
+This portfolio features projects connecting support workflows, networking and automation with Python, JavaScript and APIs. The FTTH lab demonstrates street routing and free-port checks. The support analytics lab explores rule-based classification, duplicate auditing and commercial indicators. Both public editions use synthetic data and include automated tests.
 
 </details>
